@@ -49,9 +49,10 @@ Use of each dataset is subject to the terms of its provider.
   *American Economic Review* 109(5), 1873-1910.
   [Data page](https://sites.google.com/site/cjsbaumeister/datasets).
   Cleaned series supplied: `data/clean_data/oil_shocks_monthly.csv`.
-- **Geopolitical risk.** Caldara and Iacoviello, geopolitical threats index
-  (GPRT series; GPT in the paper).
-  [Data page](https://www.matteoiacoviello.com/gpr.htm).
+- **Geopolitical threats.** Caldara, D. and Iacoviello, M. (2022),
+  "Measuring Geopolitical Risk," *American Economic Review* 112(4),
+  1194-1225. GPRT series (GPT in the paper).
+  [Data and CC BY license](https://www.matteoiacoviello.com/gpr.htm).
   Supplied: `data/raw_data/gpr_gpt_raw.xls`.
 - **Energy exposure.** World Bank, World Development Indicators (WDI),
   `EG.IMP.CONS.ZS`.
@@ -103,6 +104,13 @@ of the package to keep the supplied files.
 
 ### Launcher
 
+On Windows, if `LANG`, `LC_ALL` or `LC_CTYPE` is set to `C.UTF-8`, clear
+these variables in the current PowerShell session before running R:
+
+```
+Remove-Item Env:LANG, Env:LC_ALL, Env:LC_CTYPE -ErrorAction SilentlyContinue
+```
+
 The launcher runs one stage per call; `--help` lists the stages.
 
 ```
@@ -138,8 +146,8 @@ Rscript --vanilla 00_master.R figure1
 
 ### Scripts outside the launcher
 
-The baseline Model B estimates (Tables 3 and A.1) and the leave-one-country-out
-estimates (Table F.1) are produced by:
+The baseline Model B estimates and the leave-one-country-out estimates are
+produced by the following scripts:
 
 ```
 Rscript --vanilla scripts_R/08_panel_lp_heterogeneity.R
@@ -159,8 +167,8 @@ Rscript --vanilla scripts_R/05_merge_panel_data.R
 ```
 
 `05_merge_panel_data.R` writes `data/model_data/panel_monthly_main_20c.csv`.
-The monthly external-balance series used by the `mechanisms` stage is built
-by `scripts_R/10_prepare_external_balance_monthly.R`.
+The supplied monthly external-balance series can be checked against an
+in-memory reconstruction using `scripts_R/10_prepare_external_balance_monthly.R`.
 
 ### Figure 2
 
@@ -172,8 +180,8 @@ script for a consistency check; do not rename it to replace the missing file.
 
 ### Stages `functional-form` and `figure3`
 
-These stages run only with the flag `--design-reviewed`, after the
-following comparison:
+These stages require the flag `--design-reviewed`. Use it only after
+completing the following comparison:
 
 1. Run `Rscript --vanilla 00_master.R design`. It writes, among other files,
    `results/tables/model_b_preflight_design_contract.csv` and
