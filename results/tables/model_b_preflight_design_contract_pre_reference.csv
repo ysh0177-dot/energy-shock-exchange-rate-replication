@@ -1,0 +1,91 @@
+section,item,value
+IDENTITY,producer,修改稿/R/R2_3_R2_4_00_freeze_design_contract.R
+IDENTITY,producer_sha256,8371168e524e6d6ee46986f6fc2ef7f21bbbf8dab6b129a3ea2f981ec883fa66
+IDENTITY,post_panel_sha256,63e4f97da912ca67e3e44f2312c3c7372baf4c054fb209c8203af72455dde68e
+IDENTITY,baseline_script_08_sha256,80bf8e2cd2c44973310f2326e46b18c6dda8a236e1a5b0900356b388098f7033
+IDENTITY,baseline_result_sha256,8f3731f6ead63795f85e87503d14d70dfbe307fedba78d0a8c34153dcccd6a78
+IDENTITY,r2_9_00_script_sha256,0f670e352179966a2f7eaf2b66853302429fcc957a025d771d3b3cae5db837ec
+IDENTITY,r2_9_sample_contract_sha256,986a4d0dd5b92734557956ef7e7fa834e80eadc3dc8b0e28e4fe3be4933afad6
+IDENTITY,r2_9_sample_keys_sha256,40931d24be9d2001b7aa48b389482c21d3676755cbf53c797fd00dd7234bcc17
+IDENTITY,r2_9_sample_audit_sha256,f8d041c3b2f24287376e894938b5382f5bcb2a39683ca309f685e85d9af0972d
+IDENTITY,r2_9_closeout_note_sha256,a7b1a71a4d632dc8e2cd81accdbecbba8e131f5fdb3c21ec39da7cc4165983b2
+SHOCK_PROVENANCE,authoritative_revised_shock,oil_supply_shock_z
+SHOCK_PROVENANCE,authoritative_continuous_interaction,oil_supply_z_x_exposure_lag1y_z
+SHOCK_PROVENANCE,current_continuous_interaction_identity_max_abs_diff,1.7763568394002505e-15
+SHOCK_PROVENANCE,legacy_binary_interaction,oil_supply_x_exporter = oil_supply_shock × exporter_dummy
+SHOCK_PROVENANCE,legacy_binary_interaction_identity_max_abs_diff,0
+SHOCK_PROVENANCE,legacy_interaction_used_in_revised_models,NO
+SHOCK_PROVENANCE,raw_to_z_affine_intercept,0.15055424403417431
+SHOCK_PROVENANCE,raw_to_z_affine_slope,1.3290168873890305
+SHOCK_PROVENANCE,raw_to_z_correlation,0.99999999999999989
+SHOCK_PROVENANCE,raw_to_z_max_abs_residual,4.4408920985006262e-16
+EXPORTER_BINARY,binary_source,panel_monthly_main_20c.csv::exporter_dummy
+EXPORTER_BINARY,binary_source_panel_sha256,63e4f97da912ca67e3e44f2312c3c7372baf4c054fb209c8203af72455dde68e
+EXPORTER_BINARY,binary_time_invariant,20/20 countries PASS on model_ready_main support
+EXPORTER_BINARY,n_exporters,8
+EXPORTER_BINARY,n_importers,12
+EXPORTER_BINARY,exporter_mapping_content_sha256,aca77e620d5740adc6bb77f0bfc8c07eab7f1a1a92167da3351bfe32794a7221
+EXPORTER_BINARY,revised_binary_interaction,oil_supply_shock_z × exporter_dummy
+COMMON_SAMPLE,horizons,0:12
+COMMON_SAMPLE,exact_sample_source,R2_9_00 frozen exact horizon-specific keys
+COMMON_SAMPLE,sample_rule,Same exact country-month support across R2.3/R2.4 specifications within each horizon
+COMMON_SAMPLE,exposure_scale,Frozen panel energy_exposure_lag1y_z scale; no re-standardization
+COMMON_SAMPLE,quintile_cutoff_support,"h=0 exact support, 5520 country-month observations"
+R2_3,continuous_model,Shock_z×Exposure + Exposure + controls + country/date FE
+R2_3,binary_model,Shock_z×Exporter + controls + country/date FE
+R2_3,both_model,Shock_z×Exposure + Shock_z×Exporter + Exposure + controls + country/date FE
+R2_3,gpt_b2,Excluded
+R2_3,expected_continuous_sign,negative
+R2_3,survival_evaluation,"Evaluate sign, coefficient, CI and p-band at every h=0:12; h=11 highlighted only"
+R2_3,strong_survival,same expected sign and p < 0.05
+R2_3,marginal_survival,same expected sign and 0.05 <= p < 0.10
+R2_3,point_estimate_survival,same expected sign and p >= 0.10
+R2_3,h11_role,existing manuscript reporting horizon; not sole survival decision rule
+R2_3,magnitude_retention_threshold,NONE
+R2_4_QUINTILES,cutoff_source,R2_9_00 h=0 exact support
+R2_4_QUINTILES,cutoff_source_unit,country-month observations; no country-year de-duplication
+R2_4_QUINTILES,cutoff_source_n,5520
+R2_4_QUINTILES,cutoff_method,stats::quantile(type=7)
+R2_4_QUINTILES,cutoff_rule,Q1 x<=P20; Q2 P20<x<=P40; Q3 P40<x<=P60; Q4 P60<x<=P80; Q5 x>P80
+R2_4_QUINTILES,cutoff_recalculation,Never recompute by horizon or subgroup
+R2_4_QUINTILES,reference_group,Q1
+R2_4_QUINTILES,q1_country_fe_status,Q1 membership is time-invariant within all 20 countries on frozen h=0 support
+R2_4_QUINTILES,q1_country_set,CHL|JPN|KOR|TUR
+R2_4_QUINTILES,q1_country_set_sha256,44384cdc38e8c7af93fe9d4bed00e7dff2d295e919b8deb01a373003d4a09043
+R2_4_QUINTILES,expected_lower_order_rank_structure,Q2-Q5 conditional rank after controls and FE = 3; exactly one lower-order dimension is absorbed by country FE
+R2_4_QUINTILES,descriptive_estimand,Shock_z×Q2-Q5 are response differentials relative to Q1
+R2_4_QUINTILES,shape_reporting,"Report Q2-Q5 estimates and CIs; theta3-theta2, theta4-theta3, theta5-theta4; record whether theta2>=theta3>=theta4>=theta5"
+R2_4_QUINTILES,adjacent_contrast_inference,All adjacent contrasts must use the full coefficient covariance matrix
+R2_4_QUINTILES,spline,Excluded from primary R2.4 design
+R2_4_DESCRIPTIVE_IDENTIFICATION,expected_base_rank_deficiency,1
+R2_4_DESCRIPTIVE_IDENTIFICATION,expected_full_rank_deficiency,1
+R2_4_DESCRIPTIVE_IDENTIFICATION,required_focal_added_rank,4
+R2_4_DESCRIPTIVE_IDENTIFICATION,allowed_collinearity_source,One lower-order Q2-Q5 linear combination absorbed by country FE through time-invariant Q1 membership
+R2_4_DESCRIPTIVE_IDENTIFICATION,forbidden_collinearity,Any loss of rank among Shock_z×Q2-Q5
+R2_4_FORMAL_LINEARITY,test_type,adapted targeted nested Wald test for deviations from the linear exposure-shock interaction
+R2_4_FORMAL_LINEARITY,base_model,Shock_z×Exposure + Exposure + Q2-Q5 + Exposure×Q2-Q5 + controls + country/date FE
+R2_4_FORMAL_LINEARITY,eight_added_deviations,Shock_z×Q2-Q5 plus Shock_z×Exposure×Q2-Q5
+R2_4_FORMAL_LINEARITY,joint_null,all 8 shock-response deviation coefficients jointly equal zero
+R2_4_FORMAL_LINEARITY,expected_base_rank_deficiency,1
+R2_4_FORMAL_LINEARITY,expected_full_rank_deficiency,1
+R2_4_FORMAL_LINEARITY,required_focal_added_rank,8
+R2_4_FORMAL_LINEARITY,allowed_collinearity_source,One lower-order Q2-Q5 linear combination absorbed by country FE through time-invariant Q1 membership
+R2_4_FORMAL_LINEARITY,forbidden_collinearity,Any loss of rank among Shock_z×Q2-Q5 or Shock_z×Exposure×Q2-Q5
+R2_4_FORMAL_LINEARITY,if_not_rejected,No statistically detectable quintile-specific deviation from the linear interaction; does not prove exact linearity
+R2_4_FORMAL_LINEARITY,if_rejected,Quintile structure contains shock-response heterogeneity not captured by the constant-slope linear interaction
+R2_4_FORMAL_LINEARITY,rank_failure_rule,"If focal eight-deviation rank is below 8 at any horizon, stop; do not change bins, cutoffs or test after observing results"
+R2_4_SPLIT_SLOPE,pooled_model,Shock_z×Exposure + Shock_z×Exporter + Shock_z×Exposure×Exporter + Exposure + Exposure×Exporter + controls + country/date FE
+R2_4_SPLIT_SLOPE,identification_source,"Exporter-specific slope is identified from within-exporter variation in exposure interacted with the common standardized shock, within the pooled 20-country model"
+R2_4_SPLIT_SLOPE,importer_slope,beta_h
+R2_4_SPLIT_SLOPE,exporter_slope,beta_h + delta_h
+R2_4_SPLIT_SLOPE,slope_difference,delta_h
+R2_4_SPLIT_SLOPE,linear_combination_inference,"SE/CI/p for beta_h + delta_h must use the full coefficient covariance, including 2*Cov(beta_h,delta_h)"
+FUTURE_ESTIMATION_COLLINEARITY_RULE,descriptive_fixest_rule,A single lower-order quintile-membership collinearity caused by country-FE absorption is expected and permitted
+FUTURE_ESTIMATION_COLLINEARITY_RULE,formal_fixest_rule,A single lower-order quintile-membership collinearity caused by country-FE absorption is expected and permitted
+FUTURE_ESTIMATION_COLLINEARITY_RULE,focal_term_deletion_rule,Any collinearity deletion or omission involving a focal Shock×Qj or Shock×Exposure×Qj term requires STOP
+INFERENCE_AND_REPORTING,future_vcov,two-way clustered by iso3 and date_fe
+INFERENCE_AND_REPORTING,functional_form_vs_inference_robustness,R2.3/R2.4 answer functional-form/specification robustness; R2.9 separately answers inference robustness
+INFERENCE_AND_REPORTING,result_driven_redesign,PROHIBITED
+INFERENCE_AND_REPORTING,monotonicity_indicator,point-estimate ordering only; not a significance classification
+INFERENCE_AND_REPORTING,outcome_regression_status,NOT RUN
+INFERENCE_AND_REPORTING,manuscript_status,UNCHANGED

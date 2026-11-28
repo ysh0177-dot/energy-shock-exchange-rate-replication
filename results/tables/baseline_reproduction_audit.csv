@@ -1,0 +1,78 @@
+audit_class,check_id,expected,observed,passed
+A_independent_cross_check,fixest_version,0.14.0,0.14.0,TRUE
+A_independent_cross_check,r2_2_standardized_panel_sha256,b12a032f3295416bf9dd38fdf7f24dc595f556010ddfb1becb99676f275f1aac,b12a032f3295416bf9dd38fdf7f24dc595f556010ddfb1becb99676f275f1aac,TRUE
+A_independent_cross_check,authoritative_key_terms_sha256,8f3731f6ead63795f85e87503d14d70dfbe307fedba78d0a8c34153dcccd6a78,8f3731f6ead63795f85e87503d14d70dfbe307fedba78d0a8c34153dcccd6a78,TRUE
+A_independent_cross_check,authoritative_all_coefficients_sha256,5ea1578efb1dc365b312d89a0a006384efe05e63525cc48dd4cc8eec0fe6c2fa,5ea1578efb1dc365b312d89a0a006384efe05e63525cc48dd4cc8eec0fe6c2fa,TRUE
+A_independent_cross_check,authoritative_check_summary_sha256,efe60f51c3bca68b0e2961a06d89989b60799cd300c84bfc4c79729c08304f97,efe60f51c3bca68b0e2961a06d89989b60799cd300c84bfc4c79729c08304f97,TRUE
+A_independent_cross_check,authoritative_horizon_sample_sha256,db5ab5c2fb9ee8d60d728f47b90554f90e048575c0f3917f0b07fdb72e2ccc29,db5ab5c2fb9ee8d60d728f47b90554f90e048575c0f3917f0b07fdb72e2ccc29,TRUE
+A_independent_cross_check,panel_readr_problems,0,0,TRUE
+A_independent_cross_check,reference_key_readr_problems,0,0,TRUE
+A_independent_cross_check,reference_all_readr_problems,0,0,TRUE
+A_independent_cross_check,reference_horizon_readr_problems,0,0,TRUE
+A_independent_cross_check,reference_check_readr_problems,0,0,TRUE
+A_independent_cross_check,panel_total_rows,6220,6220,TRUE
+A_independent_cross_check,panel_main_rows,5520,5520,TRUE
+A_independent_cross_check,panel_outside_rows,700,700,TRUE
+A_independent_cross_check,main_country_count,20,20,TRUE
+A_independent_cross_check,main_month_count,276,276,TRUE
+A_independent_cross_check,main_sample_balanced,TRUE,TRUE,TRUE
+A_independent_cross_check,main_sample_first_date,2001-01-01,2001-01-01,TRUE
+A_independent_cross_check,main_sample_last_date,2023-12-01,2023-12-01,TRUE
+A_independent_cross_check,reference_all_key_structure,130 unique frozen model-horizon-term keys,130 rows,TRUE
+A_independent_cross_check,reference_key_term_structure,52 unique frozen model-horizon-term keys,52 rows,TRUE
+A_independent_cross_check,reference_horizon_structure,13 unique horizons 0:12,"0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12",TRUE
+A_independent_cross_check,reference_check_summary_structure,1-row frozen 20-country 2001-01 to 2023-12 Model B summary,rows=1,TRUE
+A_independent_cross_check,reference_check_n_horizons,13,13,TRUE
+A_independent_cross_check,reference_check_main_sample_start,2001-01-01,2001-01-01,TRUE
+A_independent_cross_check,reference_check_main_sample_end,2023-12-01,2023-12-01,TRUE
+A_independent_cross_check,reference_check_main_sample_rows,5520,5520,TRUE
+A_independent_cross_check,reference_check_country_count,20,20,TRUE
+A_independent_cross_check,reference_check_balanced_main,TRUE,TRUE,TRUE
+A_independent_cross_check,reference_check_expected_balanced_rows,5520,5520,TRUE
+A_independent_cross_check,b2_term_mapping_matches_authoritative_key_terms,TRUE,TRUE,TRUE
+B_numerical_reproduction,estimation_count,26,26,TRUE
+B_numerical_reproduction,current_all_coefficients_rows,130,130,TRUE
+B_numerical_reproduction,current_key_term_rows,52,52,TRUE
+B_numerical_reproduction,all_coefficient_key_set_matches_reference,TRUE,TRUE,TRUE
+B_numerical_reproduction,key_term_key_set_matches_reference,TRUE,TRUE,TRUE
+B_numerical_reproduction,all_numeric_fields_complete_finite,TRUE,TRUE,TRUE
+B_numerical_reproduction,stats_nobs_used_for_all_26_models,stats::nobs,stats::nobs,TRUE
+B_numerical_reproduction,required_ci_method_used_for_all_26_models,"stats::confint(model, level = 0.95); S3 -> confint.fixest","stats::confint(model, level = 0.95); S3 -> confint.fixest",TRUE
+B_numerical_reproduction,no_collinear_terms_dropped,none,none,TRUE
+B_numerical_reproduction,b2_lower_order_alias_identity_all_horizons,TRUE,TRUE,TRUE
+B_numerical_reproduction,horizon_expected_structure,TRUE,TRUE,TRUE
+B_numerical_reproduction,horizon_reference_sample_metadata,TRUE,TRUE,TRUE
+B_numerical_reproduction,horizon_min_lp_response_max_abs_difference,<= 1e-10,5.5511151231257827e-17,TRUE
+B_numerical_reproduction,horizon_max_lp_response_max_abs_difference,<= 1e-10,0e+00,TRUE
+B_numerical_reproduction,all_coefficients_sample_metadata,TRUE,TRUE,TRUE
+B_numerical_reproduction,key_terms_sample_metadata,TRUE,TRUE,TRUE
+B_numerical_reproduction,all_coefficients_max_estimate_abs_difference,<= 1e-10,1.3877787807814457e-17,TRUE
+B_numerical_reproduction,all_coefficients_max_std_error_abs_difference,<= 1e-10,7.817097663620487e-17,TRUE
+B_numerical_reproduction,all_coefficients_max_conf_low_abs_difference,<= 1e-08,1.6360610782806262e-16,TRUE
+B_numerical_reproduction,all_coefficients_max_conf_high_abs_difference,<= 1e-08,1.6361966035521869e-16,TRUE
+B_numerical_reproduction,all_coefficients_max_p_value_abs_difference,<= 1e-08,1.6400769631275125e-13,TRUE
+B_numerical_reproduction,key_terms_max_estimate_abs_difference,<= 1e-10,9.7578195523695399e-18,TRUE
+B_numerical_reproduction,key_terms_max_std_error_abs_difference,<= 1e-10,7.817097663620487e-17,TRUE
+B_numerical_reproduction,key_terms_max_conf_low_abs_difference,<= 1e-08,1.6360610782806262e-16,TRUE
+B_numerical_reproduction,key_terms_max_conf_high_abs_difference,<= 1e-08,1.6361966035521869e-16,TRUE
+B_numerical_reproduction,key_terms_max_p_value_abs_difference,<= 1e-08,1.6400769631275125e-13,TRUE
+C_successful_bookkeeping,script,R2_2_06_reproduce_baseline_model_b.R,R2_2_06_reproduce_baseline_model_b.R,TRUE
+C_successful_bookkeeping,r_version,record only,R version 4.5.2 (2025-10-31 ucrt),TRUE
+C_successful_bookkeeping,fixest_small_sample_correction,fixest defaults; no explicit ssc override,fixest defaults; no explicit ssc override,TRUE
+C_successful_bookkeeping,fixed_effects,iso3 + date_fe,iso3 + date_fe,TRUE
+C_successful_bookkeeping,vcov,vcov = ~ iso3 + date_fe,vcov = ~ iso3 + date_fe,TRUE
+C_successful_bookkeeping,legacy_baseline_interaction_usage,stored frozen baseline interaction columns are used directly,stored frozen baseline interaction columns are used directly,TRUE
+C_successful_bookkeeping,legacy_baseline_interactions_recomputed,FALSE,FALSE,TRUE
+C_successful_bookkeeping,b2_lower_order_mapping,baseline_exposure_lag1y_z_x_gpt_z -> exposure_lag1y_z_x_gpt_z,baseline_exposure_lag1y_z_x_gpt_z -> exposure_lag1y_z_x_gpt_z,TRUE
+C_successful_bookkeeping,reference_filename_rule,explicit named paths only; no globbing; no DK/wild substitution,explicit named paths only; no globbing; no DK/wild substitution,TRUE
+C_successful_bookkeeping,csv_double_text_serialization,"ordinary doubles serialized as sprintf(""%.17g"") with exact token identity enforced","ordinary doubles serialized as sprintf(""%.17g"") with exact token identity enforced",TRUE
+C_successful_bookkeeping,csv_numeric_readback_parser,character tokenization + base::as.double() for ordinary doubles,character tokenization + base::as.double() for ordinary doubles,TRUE
+C_successful_bookkeeping,csv_serialization_relative_tolerance,7.1054273576010019e-15,7.1054273576010019e-15,TRUE
+C_successful_bookkeeping,fuel_coefficients_estimated,FALSE,FALSE,TRUE
+C_successful_bookkeeping,fuel_estimation_permission,allowed only after every R2_2_06 A/B hard gate passes,all R2_2_06 A/B hard gates passed,TRUE
+C_successful_bookkeeping,term_mapping_output_sha256,verified pre-promotion SHA-256,c4f7df7c76fb222bdcafc252b900f85b69f722ec0ac2f6a7ad7c10e341a59112,TRUE
+C_successful_bookkeeping,all_coefficients_output_sha256,verified pre-promotion SHA-256,92017d252e7a35ae7fbe3ff86198fa4bf41539cdc96fd4922b8a337d24f8843e,TRUE
+C_successful_bookkeeping,key_terms_output_sha256,verified pre-promotion SHA-256,0bce1ebf19a8599192a57ca86403e239f207fd0337b907fab62007ca14025bc8,TRUE
+C_successful_bookkeeping,all_comparison_output_sha256,verified pre-promotion SHA-256,a152c1bd5fa40db608f63cee58c9f90cdcd9a0dcb5d5805cdc6ed244b45f36dd,TRUE
+C_successful_bookkeeping,key_comparison_output_sha256,verified pre-promotion SHA-256,79dc1dd4979ab845e39aff6d8e120381ee3622e3823486d038c9deb4aea65a03,TRUE
+C_successful_bookkeeping,horizon_comparison_output_sha256,verified pre-promotion SHA-256,54fc06b1908fca0da6f0b729157c9fb85b5e3255b01cbf7fe4edf385a6035f41,TRUE

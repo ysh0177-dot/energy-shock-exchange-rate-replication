@@ -1,0 +1,5 @@
+cutoff_name,probability,cutoff_value,cutoff_value_text,source_horizon,source_unit,source_n_obs,quantile_type,full_boundary_rule
+P20,0.2,-0.599477289407597,-0.59947728940759704,0,country-month,5520,7,Q1: x<=P20; Q2: P20<x<=P40; Q3: P40<x<=P60; Q4: P60<x<=P80; Q5: x>P80
+P40,0.4,-0.4200718017132824,-0.4200718017132824,0,country-month,5520,7,Q1: x<=P20; Q2: P20<x<=P40; Q3: P40<x<=P60; Q4: P60<x<=P80; Q5: x>P80
+P60,0.6,-0.20484768733206193,-0.20484768733206193,0,country-month,5520,7,Q1: x<=P20; Q2: P20<x<=P40; Q3: P40<x<=P60; Q4: P60<x<=P80; Q5: x>P80
+P80,0.8,0.413934591108917,0.413934591108917,0,country-month,5520,7,Q1: x<=P20; Q2: P20<x<=P40; Q3: P40<x<=P60; Q4: P60<x<=P80; Q5: x>P80

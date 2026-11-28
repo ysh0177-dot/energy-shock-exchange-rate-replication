@@ -1,0 +1,237 @@
+audit_class,check_id,expected,observed,passed
+A_independent_cross_check,fixest_version,0.14.0,0.14.0,TRUE
+A_independent_cross_check,standardized_panel_sha256,b12a032f3295416bf9dd38fdf7f24dc595f556010ddfb1becb99676f275f1aac,b12a032f3295416bf9dd38fdf7f24dc595f556010ddfb1becb99676f275f1aac,TRUE
+A_independent_cross_check,r2_2_05_horizon_design_sha256,c07234a9a261bf498817fa3bafb41e35f2f05b9b5b43d7a0cfb8016b39e86317,c07234a9a261bf498817fa3bafb41e35f2f05b9b5b43d7a0cfb8016b39e86317,TRUE
+A_independent_cross_check,r2_2_06_baseline_audit_sha256,7c92546146614baf98116da86a774b93cb34b3c57e3f5369c21b524eff82d0b8,7c92546146614baf98116da86a774b93cb34b3c57e3f5369c21b524eff82d0b8,TRUE
+A_independent_cross_check,r2_2_05_readr_problems,0,0,TRUE
+A_independent_cross_check,r2_2_05_frozen_horizon_structure,13 horizons; common_n = 5520 - 20*h,"5520, 5500, 5480, 5460, 5440, 5420, 5400, 5380, 5360, 5340, 5320, 5300, 5280",TRUE
+A_independent_cross_check,r2_2_05_natural_samples_equal_common,TRUE,TRUE,TRUE
+A_independent_cross_check,r2_2_05_constrained_fuel_samples_equal_common,TRUE,TRUE,TRUE
+A_independent_cross_check,r2_2_05_fuel_design_ranks,B1=2; B2 full=4; B2 increment=2 at all horizons,B1=2; B2=4; increment=2,TRUE
+A_independent_cross_check,r2_2_06_readr_problems,0,0,TRUE
+A_independent_cross_check,r2_2_06_all_audit_rows_passed,TRUE,TRUE,TRUE
+A_independent_cross_check,r2_2_06_fuel_estimation_unlocked,TRUE,TRUE,TRUE
+A_independent_cross_check,panel_readr_problems,0,0,TRUE
+A_independent_cross_check,panel_total_rows,6220,6220,TRUE
+A_independent_cross_check,main_sample_rows,5520,5520,TRUE
+A_independent_cross_check,outside_main_rows,700,700,TRUE
+A_independent_cross_check,main_sample_country_count,20,20,TRUE
+A_independent_cross_check,main_sample_month_count,276,276,TRUE
+A_independent_cross_check,main_sample_key_unique,TRUE,TRUE,TRUE
+A_independent_cross_check,main_sample_balanced,TRUE,TRUE,TRUE
+A_independent_cross_check,main_sample_first_date,2001-01-01,2001-01-01,TRUE
+A_independent_cross_check,main_sample_last_date,2023-12-01,2023-12-01,TRUE
+A_independent_cross_check,fuel_z_support_missing,0,0,TRUE
+A_independent_cross_check,fuel_z_outside_support_nonmissing,0,0,TRUE
+B_construction_self_consistency,h0_common_sample_n,5520,5520,TRUE
+B_construction_self_consistency,h0_common_sample_matches_frozen_r2_2_05,TRUE,TRUE,TRUE
+B_construction_self_consistency,h0_country_count,20,20,TRUE
+B_construction_self_consistency,h0_month_count,276,276,TRUE
+B_construction_self_consistency,h0_per_country_n_min,276,276,TRUE
+B_construction_self_consistency,h0_per_country_n_max,276,276,TRUE
+B_construction_self_consistency,h0_common_key_unique,TRUE,TRUE,TRUE
+B_construction_self_consistency,h0_finite_design_fields,TRUE,TRUE,TRUE
+B_construction_self_consistency,h0_first_base_date,2001-01-01,2001-01-01,TRUE
+B_construction_self_consistency,h0_last_base_date,2023-12-01,2023-12-01,TRUE
+B_construction_self_consistency,h0_fuel_shock_x_exposure_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h0_fuel_exposure_x_gpt_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h0_fuel_triple_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h1_common_sample_n,5500,5500,TRUE
+B_construction_self_consistency,h1_common_sample_matches_frozen_r2_2_05,TRUE,TRUE,TRUE
+B_construction_self_consistency,h1_country_count,20,20,TRUE
+B_construction_self_consistency,h1_month_count,275,275,TRUE
+B_construction_self_consistency,h1_per_country_n_min,275,275,TRUE
+B_construction_self_consistency,h1_per_country_n_max,275,275,TRUE
+B_construction_self_consistency,h1_common_key_unique,TRUE,TRUE,TRUE
+B_construction_self_consistency,h1_finite_design_fields,TRUE,TRUE,TRUE
+B_construction_self_consistency,h1_first_base_date,2001-01-01,2001-01-01,TRUE
+B_construction_self_consistency,h1_last_base_date,2023-11-01,2023-11-01,TRUE
+B_construction_self_consistency,h1_fuel_shock_x_exposure_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h1_fuel_exposure_x_gpt_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h1_fuel_triple_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h2_common_sample_n,5480,5480,TRUE
+B_construction_self_consistency,h2_common_sample_matches_frozen_r2_2_05,TRUE,TRUE,TRUE
+B_construction_self_consistency,h2_country_count,20,20,TRUE
+B_construction_self_consistency,h2_month_count,274,274,TRUE
+B_construction_self_consistency,h2_per_country_n_min,274,274,TRUE
+B_construction_self_consistency,h2_per_country_n_max,274,274,TRUE
+B_construction_self_consistency,h2_common_key_unique,TRUE,TRUE,TRUE
+B_construction_self_consistency,h2_finite_design_fields,TRUE,TRUE,TRUE
+B_construction_self_consistency,h2_first_base_date,2001-01-01,2001-01-01,TRUE
+B_construction_self_consistency,h2_last_base_date,2023-10-01,2023-10-01,TRUE
+B_construction_self_consistency,h2_fuel_shock_x_exposure_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h2_fuel_exposure_x_gpt_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h2_fuel_triple_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h3_common_sample_n,5460,5460,TRUE
+B_construction_self_consistency,h3_common_sample_matches_frozen_r2_2_05,TRUE,TRUE,TRUE
+B_construction_self_consistency,h3_country_count,20,20,TRUE
+B_construction_self_consistency,h3_month_count,273,273,TRUE
+B_construction_self_consistency,h3_per_country_n_min,273,273,TRUE
+B_construction_self_consistency,h3_per_country_n_max,273,273,TRUE
+B_construction_self_consistency,h3_common_key_unique,TRUE,TRUE,TRUE
+B_construction_self_consistency,h3_finite_design_fields,TRUE,TRUE,TRUE
+B_construction_self_consistency,h3_first_base_date,2001-01-01,2001-01-01,TRUE
+B_construction_self_consistency,h3_last_base_date,2023-09-01,2023-09-01,TRUE
+B_construction_self_consistency,h3_fuel_shock_x_exposure_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h3_fuel_exposure_x_gpt_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h3_fuel_triple_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h4_common_sample_n,5440,5440,TRUE
+B_construction_self_consistency,h4_common_sample_matches_frozen_r2_2_05,TRUE,TRUE,TRUE
+B_construction_self_consistency,h4_country_count,20,20,TRUE
+B_construction_self_consistency,h4_month_count,272,272,TRUE
+B_construction_self_consistency,h4_per_country_n_min,272,272,TRUE
+B_construction_self_consistency,h4_per_country_n_max,272,272,TRUE
+B_construction_self_consistency,h4_common_key_unique,TRUE,TRUE,TRUE
+B_construction_self_consistency,h4_finite_design_fields,TRUE,TRUE,TRUE
+B_construction_self_consistency,h4_first_base_date,2001-01-01,2001-01-01,TRUE
+B_construction_self_consistency,h4_last_base_date,2023-08-01,2023-08-01,TRUE
+B_construction_self_consistency,h4_fuel_shock_x_exposure_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h4_fuel_exposure_x_gpt_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h4_fuel_triple_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h5_common_sample_n,5420,5420,TRUE
+B_construction_self_consistency,h5_common_sample_matches_frozen_r2_2_05,TRUE,TRUE,TRUE
+B_construction_self_consistency,h5_country_count,20,20,TRUE
+B_construction_self_consistency,h5_month_count,271,271,TRUE
+B_construction_self_consistency,h5_per_country_n_min,271,271,TRUE
+B_construction_self_consistency,h5_per_country_n_max,271,271,TRUE
+B_construction_self_consistency,h5_common_key_unique,TRUE,TRUE,TRUE
+B_construction_self_consistency,h5_finite_design_fields,TRUE,TRUE,TRUE
+B_construction_self_consistency,h5_first_base_date,2001-01-01,2001-01-01,TRUE
+B_construction_self_consistency,h5_last_base_date,2023-07-01,2023-07-01,TRUE
+B_construction_self_consistency,h5_fuel_shock_x_exposure_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h5_fuel_exposure_x_gpt_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h5_fuel_triple_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h6_common_sample_n,5400,5400,TRUE
+B_construction_self_consistency,h6_common_sample_matches_frozen_r2_2_05,TRUE,TRUE,TRUE
+B_construction_self_consistency,h6_country_count,20,20,TRUE
+B_construction_self_consistency,h6_month_count,270,270,TRUE
+B_construction_self_consistency,h6_per_country_n_min,270,270,TRUE
+B_construction_self_consistency,h6_per_country_n_max,270,270,TRUE
+B_construction_self_consistency,h6_common_key_unique,TRUE,TRUE,TRUE
+B_construction_self_consistency,h6_finite_design_fields,TRUE,TRUE,TRUE
+B_construction_self_consistency,h6_first_base_date,2001-01-01,2001-01-01,TRUE
+B_construction_self_consistency,h6_last_base_date,2023-06-01,2023-06-01,TRUE
+B_construction_self_consistency,h6_fuel_shock_x_exposure_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h6_fuel_exposure_x_gpt_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h6_fuel_triple_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h7_common_sample_n,5380,5380,TRUE
+B_construction_self_consistency,h7_common_sample_matches_frozen_r2_2_05,TRUE,TRUE,TRUE
+B_construction_self_consistency,h7_country_count,20,20,TRUE
+B_construction_self_consistency,h7_month_count,269,269,TRUE
+B_construction_self_consistency,h7_per_country_n_min,269,269,TRUE
+B_construction_self_consistency,h7_per_country_n_max,269,269,TRUE
+B_construction_self_consistency,h7_common_key_unique,TRUE,TRUE,TRUE
+B_construction_self_consistency,h7_finite_design_fields,TRUE,TRUE,TRUE
+B_construction_self_consistency,h7_first_base_date,2001-01-01,2001-01-01,TRUE
+B_construction_self_consistency,h7_last_base_date,2023-05-01,2023-05-01,TRUE
+B_construction_self_consistency,h7_fuel_shock_x_exposure_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h7_fuel_exposure_x_gpt_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h7_fuel_triple_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h8_common_sample_n,5360,5360,TRUE
+B_construction_self_consistency,h8_common_sample_matches_frozen_r2_2_05,TRUE,TRUE,TRUE
+B_construction_self_consistency,h8_country_count,20,20,TRUE
+B_construction_self_consistency,h8_month_count,268,268,TRUE
+B_construction_self_consistency,h8_per_country_n_min,268,268,TRUE
+B_construction_self_consistency,h8_per_country_n_max,268,268,TRUE
+B_construction_self_consistency,h8_common_key_unique,TRUE,TRUE,TRUE
+B_construction_self_consistency,h8_finite_design_fields,TRUE,TRUE,TRUE
+B_construction_self_consistency,h8_first_base_date,2001-01-01,2001-01-01,TRUE
+B_construction_self_consistency,h8_last_base_date,2023-04-01,2023-04-01,TRUE
+B_construction_self_consistency,h8_fuel_shock_x_exposure_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h8_fuel_exposure_x_gpt_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h8_fuel_triple_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h9_common_sample_n,5340,5340,TRUE
+B_construction_self_consistency,h9_common_sample_matches_frozen_r2_2_05,TRUE,TRUE,TRUE
+B_construction_self_consistency,h9_country_count,20,20,TRUE
+B_construction_self_consistency,h9_month_count,267,267,TRUE
+B_construction_self_consistency,h9_per_country_n_min,267,267,TRUE
+B_construction_self_consistency,h9_per_country_n_max,267,267,TRUE
+B_construction_self_consistency,h9_common_key_unique,TRUE,TRUE,TRUE
+B_construction_self_consistency,h9_finite_design_fields,TRUE,TRUE,TRUE
+B_construction_self_consistency,h9_first_base_date,2001-01-01,2001-01-01,TRUE
+B_construction_self_consistency,h9_last_base_date,2023-03-01,2023-03-01,TRUE
+B_construction_self_consistency,h9_fuel_shock_x_exposure_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h9_fuel_exposure_x_gpt_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h9_fuel_triple_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h10_common_sample_n,5320,5320,TRUE
+B_construction_self_consistency,h10_common_sample_matches_frozen_r2_2_05,TRUE,TRUE,TRUE
+B_construction_self_consistency,h10_country_count,20,20,TRUE
+B_construction_self_consistency,h10_month_count,266,266,TRUE
+B_construction_self_consistency,h10_per_country_n_min,266,266,TRUE
+B_construction_self_consistency,h10_per_country_n_max,266,266,TRUE
+B_construction_self_consistency,h10_common_key_unique,TRUE,TRUE,TRUE
+B_construction_self_consistency,h10_finite_design_fields,TRUE,TRUE,TRUE
+B_construction_self_consistency,h10_first_base_date,2001-01-01,2001-01-01,TRUE
+B_construction_self_consistency,h10_last_base_date,2023-02-01,2023-02-01,TRUE
+B_construction_self_consistency,h10_fuel_shock_x_exposure_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h10_fuel_exposure_x_gpt_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h10_fuel_triple_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h11_common_sample_n,5300,5300,TRUE
+B_construction_self_consistency,h11_common_sample_matches_frozen_r2_2_05,TRUE,TRUE,TRUE
+B_construction_self_consistency,h11_country_count,20,20,TRUE
+B_construction_self_consistency,h11_month_count,265,265,TRUE
+B_construction_self_consistency,h11_per_country_n_min,265,265,TRUE
+B_construction_self_consistency,h11_per_country_n_max,265,265,TRUE
+B_construction_self_consistency,h11_common_key_unique,TRUE,TRUE,TRUE
+B_construction_self_consistency,h11_finite_design_fields,TRUE,TRUE,TRUE
+B_construction_self_consistency,h11_first_base_date,2001-01-01,2001-01-01,TRUE
+B_construction_self_consistency,h11_last_base_date,2023-01-01,2023-01-01,TRUE
+B_construction_self_consistency,h11_fuel_shock_x_exposure_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h11_fuel_exposure_x_gpt_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h11_fuel_triple_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h12_common_sample_n,5280,5280,TRUE
+B_construction_self_consistency,h12_common_sample_matches_frozen_r2_2_05,TRUE,TRUE,TRUE
+B_construction_self_consistency,h12_country_count,20,20,TRUE
+B_construction_self_consistency,h12_month_count,264,264,TRUE
+B_construction_self_consistency,h12_per_country_n_min,264,264,TRUE
+B_construction_self_consistency,h12_per_country_n_max,264,264,TRUE
+B_construction_self_consistency,h12_common_key_unique,TRUE,TRUE,TRUE
+B_construction_self_consistency,h12_finite_design_fields,TRUE,TRUE,TRUE
+B_construction_self_consistency,h12_first_base_date,2001-01-01,2001-01-01,TRUE
+B_construction_self_consistency,h12_last_base_date,2022-12-01,2022-12-01,TRUE
+B_construction_self_consistency,h12_fuel_shock_x_exposure_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h12_fuel_exposure_x_gpt_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_construction_self_consistency,h12_fuel_triple_identity,max relative error <= 7.1054273576010019e-15,0e+00,TRUE
+B_estimation_self_consistency,estimation_count,26,26,TRUE
+B_estimation_self_consistency,all_coefficients_rows,130,130,TRUE
+B_estimation_self_consistency,key_terms_rows,52,52,TRUE
+B_estimation_self_consistency,all_coefficient_key_set,exact frozen 130-row Fuel B1/B2 key set,TRUE,TRUE
+B_estimation_self_consistency,key_term_key_set,exact frozen 52-row Fuel key-term set,TRUE,TRUE
+B_estimation_self_consistency,coefficient_numeric_fields_complete_finite,TRUE,TRUE,TRUE
+B_estimation_self_consistency,confidence_interval_order,conf_low_95 <= estimate <= conf_high_95,TRUE,TRUE
+B_estimation_self_consistency,stats_nobs_used_for_all_26_models,stats::nobs,stats::nobs,TRUE
+B_estimation_self_consistency,required_ci_method_used_for_all_26_models,"stats::confint(model, level = 0.95); S3 -> confint.fixest","stats::confint(model, level = 0.95); S3 -> confint.fixest",TRUE
+B_estimation_self_consistency,no_collinear_terms_dropped,none,none,TRUE
+B_estimation_self_consistency,horizon_sample_rows,13,13,TRUE
+B_estimation_self_consistency,horizon_n_equals_5520_minus_20h,TRUE,TRUE,TRUE
+B_estimation_self_consistency,horizon_country_count,20,20,TRUE
+B_estimation_self_consistency,horizon_month_count,276 - h,"276, 275, 274, 273, 272, 271, 270, 269, 268, 267, 266, 265, 264",TRUE
+B_estimation_self_consistency,horizon_base_dates,2001-01-01 through MAIN_MONTHS[276-h],TRUE,TRUE
+B_estimation_self_consistency,formal_estimation_sample_matches_frozen_r2_2_05,TRUE,TRUE,TRUE
+B_estimation_self_consistency,check_summary_rows,1,1,TRUE
+B_estimation_self_consistency,group_values_valid,exporter | importer only,exporter | importer,TRUE
+B_estimation_self_consistency,country_group_unique,one group per iso3,TRUE,TRUE
+B_estimation_self_consistency,exporter_importer_country_count,20,8 + 12 = 20,TRUE
+C_successful_bookkeeping,script,R2_2_07_estimate_fuel_model_b.R,R2_2_07_estimate_fuel_model_b.R,TRUE
+C_successful_bookkeeping,r_version,record only,R version 4.5.2 (2025-10-31 ucrt),TRUE
+C_successful_bookkeeping,fixest_small_sample_correction,fixest defaults; no explicit ssc override,fixest defaults; no explicit ssc override,TRUE
+C_successful_bookkeeping,fixed_effects,iso3 + date_fe,iso3 + date_fe,TRUE
+C_successful_bookkeeping,vcov,vcov = ~ iso3 + date_fe,vcov = ~ iso3 + date_fe,TRUE
+C_successful_bookkeeping,fuel_b1_formula,oil_supply_z_x_fuel_trade_exposure_lag1y_z + fuel_trade_exposure_lag1y_z + dln_exr_lag1 + dln_exr_lag2 | iso3 + date_fe,oil_supply_z_x_fuel_trade_exposure_lag1y_z + fuel_trade_exposure_lag1y_z + dln_exr_lag1 + dln_exr_lag2 | iso3 + date_fe,TRUE
+C_successful_bookkeeping,fuel_b2_formula,oil_supply_z_x_fuel_trade_exposure_lag1y_z + fuel_trade_exposure_lag1y_z_x_gpt_z + oil_supply_z_x_fuel_trade_exposure_lag1y_z_x_gpt_z + fuel_trade_exposure_lag1y_z + dln_exr_lag1 + dln_exr_lag2 | iso3 + date_fe,oil_supply_z_x_fuel_trade_exposure_lag1y_z + fuel_trade_exposure_lag1y_z_x_gpt_z + oil_supply_z_x_fuel_trade_exposure_lag1y_z_x_gpt_z + fuel_trade_exposure_lag1y_z + dln_exr_lag1 + dln_exr_lag2 | iso3 + date_fe,TRUE
+C_successful_bookkeeping,unified_common_sample_rule,same 15-variable union frozen in R2_2_05,same 15-variable union frozen in R2_2_05,TRUE
+C_successful_bookkeeping,response_date_in_common_union,TRUE,TRUE,TRUE
+C_successful_bookkeeping,baseline_models_reestimated,FALSE,FALSE,TRUE
+C_successful_bookkeeping,stored_baseline_interaction_columns_reconstructed,FALSE,FALSE,TRUE
+C_successful_bookkeeping,fuel_exposure_restandardized,FALSE,FALSE,TRUE
+C_successful_bookkeeping,additional_12_month_lag_applied,FALSE,FALSE,TRUE
+C_successful_bookkeeping,csv_double_text_serialization,"ordinary doubles serialized as sprintf(""%.17g"") with exact token identity enforced","ordinary doubles serialized as sprintf(""%.17g"") with exact token identity enforced",TRUE
+C_successful_bookkeeping,csv_numeric_readback_parser,character tokenization + base::as.double() for ordinary doubles,character tokenization + base::as.double() for ordinary doubles,TRUE
+C_successful_bookkeeping,csv_nan_na_identity_check,NaN and NA must remain distinguishable,NaN and NA must remain distinguishable,TRUE
+C_successful_bookkeeping,csv_serialization_relative_tolerance,7.1054273576010019e-15,7.1054273576010019e-15,TRUE
+C_successful_bookkeeping,fuel_coefficients_estimated,TRUE,TRUE,TRUE
+C_successful_bookkeeping,result_dependent_specification_change,FALSE,FALSE,TRUE
+C_successful_bookkeeping,all_coefficients_output_sha256,verified pre-promotion SHA-256,e6f6d7483e60828f5075608314b3081b53fac15c4b3a9547f7110c0b963a02ff,TRUE
+C_successful_bookkeeping,key_terms_output_sha256,verified pre-promotion SHA-256,c89edc6c0c07ee5d9af8ef2691fd69709225e01bccfa208e0453b2144284a799,TRUE
+C_successful_bookkeeping,horizon_sample_output_sha256,verified pre-promotion SHA-256,053c40ad634913e4023548e98e1f3a56e80c1c62179c202709f504565bd89cff,TRUE
+C_successful_bookkeeping,check_summary_output_sha256,verified pre-promotion SHA-256,faad4e1766f940076655ce938294635bebe2f6c78e733d316094f5a79ed88c32,TRUE

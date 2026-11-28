@@ -1,0 +1,11 @@
+exposure_quintile,trade_role,n_obs,n_countries
+Q1,exporter,0,0
+Q1,importer,1104,4
+Q2,exporter,0,0
+Q2,importer,1104,6
+Q3,exporter,108,2
+Q3,importer,996,6
+Q4,exporter,996,5
+Q4,importer,108,3
+Q5,exporter,1104,5
+Q5,importer,0,0
